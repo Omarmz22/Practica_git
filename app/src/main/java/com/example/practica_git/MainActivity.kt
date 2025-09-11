@@ -17,6 +17,7 @@ class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
+        bhfuhfurnuinjnrbf
         setContent {
             Practica_gitTheme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
